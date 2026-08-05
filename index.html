@@ -3,41 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Online Flipbook Presentation</title>
+  <title>Sundarkand Flipbook</title>
 
   <!-- DearFlip CSS (from CDN) -->
   <link href="https://cdn.jsdelivr.net/npm/dearflip@1.7.3/css/dflip.min.css" rel="stylesheet" type="text/css">
-  <!-- Icons for controls -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
   <style>
-    /* Fullscreen reader setup */
     html, body {
       margin: 0;
       padding: 0;
+      width: 100%;
       height: 100%;
       background-color: #1a1a1a;
       overflow: hidden;
     }
     .df-container {
-      height: 100vh;
       width: 100vw;
+      height: 100vh;
     }
   </style>
 </head>
 <body>
 
-<!-- Flipbook Container -->
-  <div class="container">
-    <div class="_df_book" 
-         height="100%" 
-         webgl="false" 
-         source="Sundarkand.pdf" 
-         id="df_manual_book">
-    </div>
+  <!-- Flipbook Container -->
+  <div class="_df_book df-container" 
+       source="Sundarkand.pdf" 
+       webgl="false" 
+       id="df_manual_book">
   </div>
 
-  <!-- jQuery & DearFlip JS (from CDN) -->
+  <!-- REQUIRED: jQuery and DearFlip JS CDN links -->
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dearflip@1.7.3/js/dflip.min.js" type="text/javascript"></script>
 
