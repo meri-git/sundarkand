@@ -22,18 +22,26 @@
       width: 100vw;
       height: 100vh;
     }
+    /* Forces the flipbook stage to expand and fill empty side padding */
+    .df-container {
+      padding: 0 !important;
+    }
   </style>
 </head>
 <body>
 
-  <!-- Flipbook Container with explicit height and 3D webgl mode enabled -->
+  <!-- Single page mode (pageMode="1") & full viewport width/height settings -->
   <div class="_df_book" 
        id="flipbook-container"
        source="Sundarkand.pdf" 
-       webgl="true">
+       webgl="true"
+       pageMode="1"
+       singlePageMode="1"
+       paddingLeft="0"
+       paddingRight="0">
   </div>
 
-  <!-- jQuery CDN + Local DearFlip JS -->
+  <!-- jQuery & Local DearFlip JS -->
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="dflip/js/dflip.min.js" type="text/javascript"></script>
 
